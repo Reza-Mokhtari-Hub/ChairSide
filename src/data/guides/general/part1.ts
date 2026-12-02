@@ -964,7 +964,7 @@ export const GENERAL_GUIDES_PART1: ClinicalGuide[] = [
   }),
 
   // =========================================================================
-  // 4. general-medical-emergency (emergency) — ZERO hardcoded 0.3 mg epinephrine!
+  // 4. general-medical-emergency (emergency)
   // =========================================================================
   buildGuide({
     id: 'general-medical-emergency',

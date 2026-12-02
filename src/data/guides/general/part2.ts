@@ -3,7 +3,7 @@ import { buildGuide } from '../factory';
 
 export const GENERAL_GUIDES_PART2: ClinicalGuide[] = [
   // =========================================================================
-  // 5. gen-instruments-guide (instrument) — MUST OMIT patientFactors & patientAssessment!
+  // 5. gen-instruments-guide (instrument)
   // =========================================================================
   buildGuide({
     id: 'gen-instruments-guide',
@@ -636,7 +636,7 @@ export const GENERAL_GUIDES_PART2: ClinicalGuide[] = [
   }),
 
   // =========================================================================
-  // 7. gen-room-prep-guide (equipment) — MUST INCLUDE patientFactors & patientAssessment!
+  // 7. gen-room-prep-guide (equipment)
   // =========================================================================
   buildGuide({
     id: 'gen-room-prep-guide',

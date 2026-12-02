@@ -1,14 +1,22 @@
 {
-  "name": "react-example",
+  "name": "chairside",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Offline-first bilingual (Persian/English) dental clinical quick reference, procedural checklists, materials & instruments library, and chairside utilities.",
+  "author": "Reza-Mokhtari-Hub",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Reza-Mokhtari-Hub/chairside.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
     "build": "vite build",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "test": "tsx --test src/utils/clinicalLogic.test.ts"
   },
   "dependencies": {
     "@fontsource/plus-jakarta-sans": "^5.3.0",
